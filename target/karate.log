@@ -1,0 +1,453 @@
+00:49:11.759 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:49:11.770 [main] DEBUG com.intuit.karate.Suite - waiting for 3 features to complete
+00:49:13.385 [pool-2-thread-5] INFO  com.intuit.karate - karate.env system property was: null 
+00:49:13.385 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+00:49:13.385 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+00:49:13.385 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+00:49:13.385 [pool-2-thread-4] INFO  com.intuit.karate - karate.env system property was: null 
+00:49:13.549 [pool-2-thread-4] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/UsuariosPositivos/createUser.feature - call by tag at line 8: createUser
+00:49:13.549 [pool-2-thread-5] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/UsuariosPositivos/createUser.feature - call by tag at line 8: createUser
+00:49:13.910 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/123
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+00:49:13.913 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 99
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"nome":"Gabriel Besada","email":"gabito1519@gmail.com","password":"tester","administrador":"true"}
+
+00:49:13.913 [pool-2-thread-5] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 99
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"nome":"Gabriel Besada","email":"gabito8653@gmail.com","password":"tester","administrador":"true"}
+
+00:49:13.913 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 100
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"nome":"Gabriel Besada","email":"galessandro@gmail.com","password":"tester","administrador":"true"}
+
+00:49:13.913 [pool-2-thread-4] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 99
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"nome":"Gabriel Besada","email":"gabito2045@gmail.com","password":"tester","administrador":"true"}
+
+00:49:14.946 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1028
+1 < 201
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 137e76df9ad3b795e28ff4d2b15aac88;o=1
+1 < date: Mon, 23 Mar 2026 05:49:15 GMT
+1 < server: Google Frontend
+1 < Content-Length: 82
+{
+    "message": "Cadastro realizado com sucesso",
+    "_id": "iZCw1Wih67ayJnHC"
+}
+
+00:49:14.946 [pool-2-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 1028
+1 < 201
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 8735bf693bbe2e2ed8681f722e8581e4
+1 < date: Mon, 23 Mar 2026 05:49:15 GMT
+1 < server: Google Frontend
+1 < Content-Length: 82
+{
+    "message": "Cadastro realizado com sucesso",
+    "_id": "tFniEEL3rsKRcR5T"
+}
+
+00:49:14.946 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1028
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 771de69b9f041b219108884ede250e0a
+1 < date: Mon, 23 Mar 2026 05:49:15 GMT
+1 < server: Google Frontend
+1 < Content-Length: 67
+{
+    "id": "id deve ter exatamente 16 caracteres alfanuméricos"
+}
+
+00:49:14.946 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 1028
+1 < 201
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 95e4241bb7b66040b547985aec5e5a53
+1 < date: Mon, 23 Mar 2026 05:49:15 GMT
+1 < server: Google Frontend
+1 < Content-Length: 82
+{
+    "message": "Cadastro realizado com sucesso",
+    "_id": "3s6AmjjEVjgH0vZo"
+}
+
+00:49:14.946 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1028
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: e916b661fbf71cedc1112bbe7608322c
+1 < date: Mon, 23 Mar 2026 05:49:15 GMT
+1 < server: Google Frontend
+1 < Content-Length: 53
+{
+    "message": "Este email já está sendo usado"
+}
+
+00:49:14.966 [pool-2-thread-4] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+00:49:14.966 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+00:49:14.968 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+00:49:14.979 [pool-2-thread-5] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/tFniEEL3rsKRcR5T
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+00:49:14.983 [pool-2-thread-1] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/UsuariosPositivos/createUser.feature - call by tag at line 8: createUser
+00:49:14.983 [pool-2-thread-2] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/UsuariosPositivos/createUser.feature - call by tag at line 8: createUser
+00:49:15.005 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 99
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"nome":"Gabriel Besada","email":"gabito4959@gmail.com","password":"tester","administrador":"true"}
+
+00:49:15.005 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 99
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"nome":"Gabriel Besada","email":"gabito9295@gmail.com","password":"tester","administrador":"true"}
+
+00:49:15.521 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 554
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: efabc5f4eaaa4ff68ef86acc777e3af5
+1 < date: Mon, 23 Mar 2026 05:49:15 GMT
+1 < server: Google Frontend
+1 < Content-Length: 3874
+{
+    "quantidade": 18,
+    "usuarios": [
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito2045@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "3s6AmjjEVjgH0vZo"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabitoNew2950@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "EvnnDBNYoJYzO8xv"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabitoNew8047@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "GUHc1YEJBA3K90Q7"
+        },
+        {
+            "nome": "Usuario Test1",
+            "email": "prueba18@test.com",
+            "password": "1234",
+            "administrador": "true",
+            "_id": "I205YJFmZzyRjIst"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito449@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "K15lho8SjUMHU07H"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito1710@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "MEKl4PFnzYcUuZ31"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito4340@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "MkZsjAEB6pSz3zL4"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "galessandro@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "OQZemmMAAe2UseWl"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito177@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "PvsgN1qOhsiq7uCC"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito1519@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "iZCw1Wih67ayJnHC"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabitoNew5803@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "kNK1kSU9rDagqZ1m"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito545@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "pfpFFpZR66TXAbnu"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito8653@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "tFniEEL3rsKRcR5T"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito7191@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "ucbb6vKGbNFPescC"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito113@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "x3qLYjoj8dJ3M1rG"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito493@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "ytxbA2bTOQiawJzN"
+        },
+        {
+            "nome": "Gabriel Besada",
+            "email": "gabito3675@gmail.com",
+            "password": "tester",
+            "administrador": "true",
+            "_id": "zKMa8EcIU3u9Akor"
+        }
+    ]
+}
+
+00:49:15.526 [pool-2-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 546
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: e16aa8ad83ddc82d140f4c0c7cb2aaf8
+1 < date: Mon, 23 Mar 2026 05:49:15 GMT
+1 < server: Google Frontend
+1 < Content-Length: 155
+{
+    "nome": "Gabriel Besada",
+    "email": "gabito8653@gmail.com",
+    "password": "tester",
+    "administrador": "true",
+    "_id": "tFniEEL3rsKRcR5T"
+}
+
+00:49:15.559 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 554
+1 < 201
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: d5dab3a053ec3794dbb40e5db660875c
+1 < date: Mon, 23 Mar 2026 05:49:15 GMT
+1 < server: Google Frontend
+1 < Content-Length: 82
+{
+    "message": "Cadastro realizado com sucesso",
+    "_id": "8hz3Vg4qE27TOQTM"
+}
+
+00:49:15.567 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > DELETE https://serverest.dev/usuarios/8hz3Vg4qE27TOQTM
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+00:49:15.742 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 3 (2 remaining) classpath:examples/UsuariosNegativos/negativeUsers.feature
+00:49:15.868 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 3 (1 remaining) classpath:examples/UsuariosPositivos/createUser.feature
+00:49:16.468 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1462
+1 < 201
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 42654e1bf433c0ccbde5f85e8b40b229
+1 < date: Mon, 23 Mar 2026 05:49:16 GMT
+1 < server: Google Frontend
+1 < Content-Length: 82
+{
+    "message": "Cadastro realizado com sucesso",
+    "_id": "IPIajxtKE2fdoflW"
+}
+
+00:49:16.475 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > PUT https://serverest.dev/usuarios/IPIajxtKE2fdoflW
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 102
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"nome":"Gabriel Besada","email":"gabitoNew2128@gmail.com","password":"tester","administrador":"true"}
+
+00:49:16.912 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1345
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 8d36c1f3330de79fe28ff4d2b15aa1e0
+1 < date: Mon, 23 Mar 2026 05:49:17 GMT
+1 < server: Google Frontend
+1 < Content-Length: 51
+{
+    "message": "Registro excluído com sucesso"
+}
+
+00:49:17.008 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 532
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 25d16f9b3e6acadaebb7250320863edf
+1 < date: Mon, 23 Mar 2026 05:49:17 GMT
+1 < server: Google Frontend
+1 < Content-Length: 50
+{
+    "message": "Registro alterado com sucesso"
+}
+
+00:49:17.351 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 3 (0 remaining) classpath:examples/UsuariosPositivos/users.feature
